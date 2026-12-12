@@ -1,0 +1,13 @@
+# Only the add-on, tests and docs are part of the repository.
+/*
+!/auto_material_manager_pro/
+!/tests/
+!/docs/
+!/README.md
+!/LICENSE
+!/.gitignore
+!/.gitattributes
+
+__pycache__/
+*.pyc
+*.blend1

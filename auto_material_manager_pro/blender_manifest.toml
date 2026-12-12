@@ -1,0 +1,27 @@
+schema_version = "1.0.0"
+
+id = "auto_material_manager_pro"
+version = "2.3.0"
+name = "Auto Material Manager PRO"
+tagline = "Material library, PBR analyzer, batch tools and smart assignment"
+maintainer = "Auto Material Manager Team"
+type = "add-on"
+
+tags = ["Material", "Node", "Pipeline"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Read/write material libraries, presets and settings"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "/.git/",
+  "/tests/",
+]
