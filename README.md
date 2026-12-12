@@ -6,6 +6,8 @@
 
 Library · Creator · Editor · Inspector · PBR Analyzer · Smart Assignment · Batch Tools · Cleanup
 
+**English** | [Türkçe](README.tr.md)
+
 ![Blender](https://img.shields.io/badge/Blender-4.2%20%E2%86%92%205.1-orange?logo=blender&logoColor=white)
 ![Version](https://img.shields.io/badge/version-2.3.0-blue)
 ![Presets](https://img.shields.io/badge/presets-559-brightgreen)
